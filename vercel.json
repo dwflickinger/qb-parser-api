@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/index.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/health", "dest": "/api/index.js" },
+    { "src": "/parse", "dest": "/api/index.js" },
+    { "src": "/detect", "dest": "/api/index.js" },
+    { "src": "/supported-formats", "dest": "/api/index.js" },
+    { "src": "/api/(.*)", "dest": "/api/index.js" }
+  ]
+}
